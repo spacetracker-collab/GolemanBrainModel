@@ -1,0 +1,17 @@
+{
+  "title": "Goleman Multi-Quotient Neural Network",
+  "upload_type": "software",
+  "description": "Multi-intelligence neural architecture with GNN, meta-learning, and evolutionary fitness.",
+  "creators": [
+    {
+      "name": "Anonymous"
+    }
+  ],
+  "keywords": [
+    "AI",
+    "GNN",
+    "Intelligence",
+    "Neural Networks"
+  ],
+  "license": "MIT"
+}
